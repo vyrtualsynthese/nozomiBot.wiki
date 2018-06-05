@@ -11,4 +11,6 @@ Here you'll find all informations about the commands supported by the bot and ho
 | !game            | Says the name of the played game                    | | Hearthstone |
 | !last [username] | Says the datetime when the viewer [username] has come | !last ashuvidz | La dernière fois que ashuvidz est venu était le 5 juin 2018 à 20:41 |
 | !random [integer greater than 1] | Says a random number between 1 and [integer] | !random 100 | 98 |
-| !echo [message]  | Says the [message]                                  | !echo hello world! | hello world! 
+| !echo [message]  | Says the [message]                                  | !echo hello world! | hello world! |
+| !users           | Says the list of viewers connected                  | | ioni14, ashuvidz |
+| !mods            | Says the list of moderators connected               | | aoinozomibot, awesomemodo |
