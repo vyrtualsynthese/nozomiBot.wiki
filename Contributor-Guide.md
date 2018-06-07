@@ -1,4 +1,4 @@
-# Git Workflow
+# Project Workflow
 ## Initialisation d'un projet
 * Commencer par cloner le projet `git clone <urlDuProjet>`
 * Créer sa branche si besoin à partir de develop `git checkout -b "myFeature" "dev"`
