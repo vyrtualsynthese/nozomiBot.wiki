@@ -1,5 +1,10 @@
-# Setup
+# Prerequisites
+* [Yarn](https://yarnpkg.com/lang/en/docs/install/)
+* [Docker](https://docs.docker.com/install/)
+* [Docker compose (for development only)](https://docs.docker.com/compose/install/)
+* [NYC](https://istanbul.js.org/)
 
+# Setup
 * Go to the project dir : `cd nozomiBot`
 * Copy `.env.dist` to `.env` : `cp .env.dist .env`
 * Configure `.env` : `vim .env`
@@ -7,7 +12,6 @@
 * Install the dependencies : `docker run -it --rm -u $(id -u):$(id -g) -v "$PWD":/app -w /app node:8-alpine yarn install`
 * Launch Docker containers :
     * development env : `docker-compose -f docker-compose.dev.yml up -d`
-    * production env : `docker stack deploy -c docker-compose.yml <name>`
 * Use `docker container attach <containerid>` to put commands from the console. [See the official documentation](https://docs.docker.com/engine/reference/commandline/attach/#parent-command).
 
 ## Run Tests
