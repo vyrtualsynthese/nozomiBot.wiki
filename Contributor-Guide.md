@@ -36,7 +36,7 @@ To send code coverage report to coveralls service.
 * On importe les modifications depuis le repo distant vers notre local `git pull --rebase` Le "rebase" indique qu'on importe l'historique ce qui évitera de devoir refaire un commit.
 * On ajoute les fichiers modifié en staging pour un future commit `git add <leNomDuFichier>` ou on ajoute tous `git add .`
 * On effectue un commit en suivant la convention suivante `git commit -am <monMessageDeCommit>` "am" ajoutera automatiquement les non staged modified files aux commit et "m" permet d'ajouter le message sans passer par VIM
-  * `[<Numero du Ticket ou Nom de la feature>] <WIP FIX DOC FEATURE TEST CONFIG> : [nomDuWebService] Un titre qui résume le travail effectué`
+  * `<WIP FIX DOC FEATURE TEST CONFIG> : [nomDuWebService] Un titre qui résume le travail effectué`
     * Le numéro de Ticket vient des Issues Github et la Feature généralement du tableau du projet Github.
     * WIP pour Workin Progress (quand vous voulez sauvegarder sur le distant une modification pas encore finis) / FIX quand vous avez corrigé quelque chose / DOC quand vous avez éditez de la documentation intégré au projet / FEATURE quand il sagit d'une évolution / TEST Quand vous avez fait de la rédaction de testes / CONFIG quand il sagit de fichiers de parametrages du projet.
     * nomDuWebService : Correspond au webservice sur lequel vous travaillez ex : Twitch, Standard, Discord ...
