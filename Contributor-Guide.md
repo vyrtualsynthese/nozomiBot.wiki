@@ -6,30 +6,24 @@
 
 # Setup
 * Go to the project dir : `cd nozomiBot`
-* Copy `.env.dist` to `.env` : `cp .env.dist .env`
-* Configure `.env` : `vim .env`
-* Set the rights to `var` (`1000` is the user `node` in the node container) : `setfacl -dR -m u:$(id -u):rwX -m u:1000:rwX var`
-* Install the dependencies : `docker run -it --rm -u $(id -u):$(id -g) -v "$PWD":/app -w /app node:8-alpine yarn install`
+* `make install`
+* Configure `.env`
 * Launch Docker containers :
     * development env : `docker-compose -f docker-compose.dev.yml up -d`
 * Use `docker container attach <containerid>` to put commands from the console. [See the official documentation](https://docs.docker.com/engine/reference/commandline/attach/#parent-command).
 
 ## Run Tests
-You will need nyc installed globally to check code coverage
-* `$ yarn global add nyc`
 To run the linter
-* `$ docker-compose exec node yarn lint`
+* `$ make lint`
 To run tests
-* `$ docker-compose exec node yarn test`
-To send code coverage report to coveralls service.
-* `$ docker-compose exec node yarn coveralls`
+* `$ make tests`
 
 # Project Workflow
 ## Initialisation d'un projet
 * Commencer par cloner le projet `git clone <urlDuProjet>`
 * Créer sa branche si besoin à partir de develop `git checkout -b "myFeature" "dev"`
 
-## Travailler sur une branch
+## Travailler sur une branche
 * On récupère les changements sur le repo distant `git fetch --all`
 * On verifie qu'on travail sur la bonne branch `git branch`
 * Si besoin on se replace sur la bonne branch `git checkout <maFeature>`
