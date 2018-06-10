@@ -49,7 +49,7 @@ Generalement une fois un dev finis on va vouloier reporter ses modifications sur
 ### Gérer le Rebase
 Il faut commencer par importer les modifications depuis la branch sur laquelle on souhaite reporter nos modifications. L'idée ici est de gérer les potentiels conflicts sur notre propre branche pour pouvoir reussir facilement l'envois (merge) des modifications sur la branche commune ici develop).
 * On verifie qu'on est bien placé sur notre branch qui contient les modifications `git branch` si ce n'est pas le cas on switch sur la bonne branch `git checkout <laBonneBranche>`
-* On va rebase les modifications depuis la branche receveuse `git rebase -i <branche receveuse>`
+* On va rebase les modifications depuis la branche receveuse `git rebase -i origin/<branche receveuse>`
   * Un fichier s'ouvrira dans VIM et vous proposera de selectionner une liste de commits. Laissez "pick" devant les commits utiles et remplacez par "s" ou "squash" devant les commit qui n'ont pas besoin de rester dans l'historique. Typiquement des WIP, des FIX suite a une erreur sur les testes ou un rejet de travis par exemple.
   * Vous aurez peut être des conflits de merge à gérer si vous faites beaucoup de squash.
   * N'oubliez pas de lancer les testes à chaques étapes `yarn lint` et `yarn test`
