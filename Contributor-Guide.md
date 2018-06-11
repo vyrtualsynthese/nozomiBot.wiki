@@ -34,7 +34,8 @@ To run tests
 
 ## Working on a task
 * We use [a Kanban in Github projects Tool to list tasks](https://github.com/vyrtualsynthese/nozomiBot/projects/1)
-* 
+* Backlog is taskes planned for future Sprints, Todo is planned for the actual sprint, in progress is currently taken by a contributor, done is current sprint done tasks.
+* When you want to take a task you can put your github username with a @ on the first line.
 
 ## Travailler sur une branche
 * On récupère les changements sur le repo distant `git fetch --all`
