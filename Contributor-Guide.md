@@ -32,6 +32,10 @@ To run tests
 * Commencer par cloner le projet `git clone <urlDuProjet>`
 * Créer sa branche si besoin à partir de develop `git checkout -b "myFeature" "dev"`
 
+## Working on a task
+* We use [a Kanban in Github projects Tool to list tasks](https://github.com/vyrtualsynthese/nozomiBot/projects/1)
+* 
+
 ## Travailler sur une branche
 * On récupère les changements sur le repo distant `git fetch --all`
 * On verifie qu'on travail sur la bonne branch `git branch`
