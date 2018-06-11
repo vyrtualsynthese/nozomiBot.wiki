@@ -68,13 +68,10 @@ Il faut commencer par importer les modifications depuis la branch sur laquelle o
   * Vous aurez peut être des conflits de merge à gérer si vous faites beaucoup de squash.
   * N'oubliez pas de lancer les testes à chaques étapes `yarn lint` et `yarn test`
   * Enregistrez le fichier et verifiez l'etat du rebase `git status` vous deverez peut être faire `git rebase --continue`
-* Une fois le rebase finis, on envois les modifications sur le repo distant `git push`
+* Une fois le rebase finis, on envois les modifications sur le repo distant `git push -f`
 * On attend le rapport de Travis sur le Discord. Si il valide vous pouvez passer à l'etape suivant.
 
 ### Le merge
 Maintenant que votre branch est à jours avec les modifications de develop il est temps d'envoyer vos modifications vers develop.
-* On passe sur la branch de destination `git checkout <branchDeDestination>`
-* On récupère les modifications de cette branch `git pull`
-* On verifie qu'on est à jours `git status`
-* Si tout est bon on va effectuer un merge en mode squash. L'objectif est que dans l'historique de la branche receveuse on ai un seul gros commit correspondant à une feature plutôt que plein de petits commits. Le parametre Squash va fusionner tous les commits. `git merge --squash <votreBranch>`.
-TODO: Finir la procédure, je suis pas trop sur des cas possibles.
+* Rendez vous sur github et ouvrez une pull request
+* Verifier si il y a des problème pour le merge (normalement non si le rebase c'est bien passé.
