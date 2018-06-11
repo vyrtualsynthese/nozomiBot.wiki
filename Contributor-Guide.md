@@ -14,10 +14,18 @@
 * Use `docker container attach <containerid>` to put commands from the console. [See the official documentation](https://docs.docker.com/engine/reference/commandline/attach/#parent-command).
 
 ## Run Tests
+### On Linux systems
 To run the linter
 * `$ make lint`
 To run tests
 * `$ make tests`
+
+### On Windows Systems
+You will need Yarn installed
+To run the linter
+* `$ yarnlint`
+To run tests
+* `$ yarn test`
 
 # Project Workflow
 ## Initialisation d'un projet
