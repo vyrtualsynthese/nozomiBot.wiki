@@ -2,7 +2,6 @@
 * [Yarn](https://yarnpkg.com/lang/en/docs/install/)
 * [Docker](https://docs.docker.com/install/)
 * [Docker compose (for development only)](https://docs.docker.com/compose/install/)
-* [NYC](https://istanbul.js.org/)
 
 # Setup
 * Go to the project dir : `cd nozomiBot`
