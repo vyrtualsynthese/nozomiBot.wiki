@@ -9,6 +9,8 @@
 * Configure `.env`
 * Launch Docker containers :
     * development env : `docker-compose -f docker-compose.dev.yml up -d`
+    * you may need to remove the line `ports:
+            - 127.0.0.1:8080:3000` in docker-compose.dev.yml if you have not configured you NAT ports to run the webhook server.
 * Use `docker container attach <containerid>` to put commands from the console. [See the official documentation](https://docs.docker.com/engine/reference/commandline/attach/#parent-command).
 
 ## Run Tests
