@@ -16,3 +16,4 @@ Here you'll find all informations about the commands supported by the bot and ho
 | !echo [message]  | Says the [message]                                  | !echo hello world! | hello world! |
 | !users           | Says the list of viewers connected                  | | ioni14, ashuvidz |
 | !mods            | Says the list of moderators connected               | | aoinozomibot, awesomemodo |
+| !follows check [username] | Verify if the user is a follower           | | Toto is following the channel |
